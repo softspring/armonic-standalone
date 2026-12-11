@@ -31,7 +31,7 @@
         "fakerphp/faker": "^1.24.1",
         "friendsofphp/php-cs-fixer": "^3.95.8",
         "phpstan/phpstan": "^2.2.2",
-        "phpunit/phpunit": "^12.5.30",
+        "phpunit/phpunit": "^13.5.1",
         "rector/rector": "^2.6.7",
         "symfony/debug-bundle": "~8.1.0",
         "symfony/maker-bundle": ">=1.67",
