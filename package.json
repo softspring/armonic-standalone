@@ -1,7 +1,7 @@
 {
     "devDependencies": {
         "@babel/core": "^7.17.0",
-        "@babel/preset-env": "^7.16.0",
+        "@babel/preset-env": "^8.1.5",
         "@popperjs/core": "^2.11.8",
         "@softspring/cms-bundle": "file:vendor/softspring/cms-bundle",
         "@softspring/collection-form-type": "file:vendor/softspring/collection-form-type",
